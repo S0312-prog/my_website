@@ -3,21 +3,24 @@ import { GraduationCap, Award } from 'lucide-react';
 
 export default function About() {
   const interests = [
+    "Sunspot Physics",
+    "Sunspot Oscillations",
     "Solar Flare Physics",
     "X-ray Spectroscopy",
     "Mid-Infrared Solar Diagnostics",
     "Chromospheric Evaporation",
     "Radiative Transfer Modeling",
-    "Multi-wavelength Data Integration",
-    "Solar Oscillations"
+    "Multi-wavelength Data Integration"
   ];
 
   const awards = [
-    { title: "AAS Studentship Award", detail: "57th Meeting of the AAS Solar Physics Division, Baltimore, USA (Aug 2026)" },
-    { title: "Top 10 Paper Selection", detail: "URSI Student Paper Competition (2026)" },
     { title: "FAPESP Fellowship", detail: "Brazil (Feb 2026 – Present)" },
+    { title: "AAS Studentship Award", detail: "57th Meeting of the AAS Solar Physics Division, Baltimore, USA (Aug 2026)" },
+    { title: "URSI Student Paper Competition – Top 10 Paper Finalist", detail: "International Union of Radio Science (Aug 2026)" },
     { title: "SAGE III Featured Paper/Poster Award", detail: "INPE, Brazil (Sep 2025)" },
     { title: "CNPq Scholarship", detail: "Brazil (Aug 2025 – Jan 2026)" },
+    { title: "Certificate of Excellence", detail: "ISITE-ISRO Internship, India (Aug 2024)" },
+    { title: "Certificate of Appreciation", detail: "SAMBHAJ NGO, India (May 2024)" },
     { title: "INSPIRE Scholarship", detail: "India (Nov 2021 – July 2024)" }
   ];
 
@@ -33,7 +36,7 @@ export default function About() {
           <h2 className="text-3xl md:text-4xl font-bold mb-4">About Me</h2>
           <div className="w-20 h-1 bg-amber-500 rounded-full mb-8"></div>
           <p className="text-lg text-slate-300 leading-relaxed mb-8">
-            I am a Master's student in Electrical and Computer Engineering with a focus on Solar Physics at the Center for Radio Astronomy and Astrophysics Mackenzie (CRAAM), Mackenzie Presbyterian University in São Paulo, Brazil, supported by a FAPESP fellowship. My thesis follows the evolution and morphology of solar active regions at mid-infrared (30 THz) frequencies. I also work on sunspot oscillations, radiative transfer modeling of the lower solar atmosphere, and the X-ray and radio signatures of solar flares.
+            I am a Master's student in Electrical and Computer Engineering with a focus on Solar Physics at the Center for Radio Astronomy and Astrophysics Mackenzie (CRAAM), Mackenzie Presbyterian University in São Paulo, Brazil, supported by a FAPESP MSc Research Fellowship. My research examines the thermal structure and post-flare dynamics of solar active regions at 10 μm (30 THz) with multi-wavelength constraints, alongside sunspot oscillations, radiative transfer modeling, solar flare X-ray/radio diagnostics, and computational solar dynamo modeling.
           </p>
           <div className="flex flex-wrap gap-2">
             {interests.map((interest) => (
@@ -57,10 +60,11 @@ export default function About() {
             </div>
             <div className="space-y-6">
               <div>
-                <h4 className="text-lg font-medium text-slate-200">MSc in Electrical and Computer Engineering</h4>
-                <p className="text-amber-500/80 text-sm mb-2">Mackenzie Presbyterian University, CRAAM | Aug 2025 – Present</p>
-                <p className="text-slate-400 text-sm mb-2">Thesis: <em>Analysis of the Evolution and Morphology of Active Regions at Mid-IR Frequencies.</em></p>
-                <p className="text-slate-400 text-sm">Coursework: Space Climate, Electrodynamics, Theory of Electromagnetic Emission.</p>
+                <h4 className="text-lg font-medium text-slate-200">MSc in Electrical and Computer Engineering (Solar Physics Focus)</h4>
+                <p className="text-amber-500/80 text-sm mb-2">Mackenzie Presbyterian University, CRAAM | Aug 2025 – June 2027 (Expected)</p>
+                <p className="text-slate-400 text-sm mb-1.5">Advisors: Prof. C. G. Giménez de Castro and Prof. P. J. A. Simões</p>
+                <p className="text-slate-400 text-sm mb-1.5">Research: <em>Thermal Structure and Post-Flare Dynamics of Solar Active Regions at 10 μm with Multi-Wavelength Constraints.</em></p>
+                <p className="text-slate-400 text-sm">Coursework: Space Climate, Electrodynamics, Theory of Electromagnetic Emission, Presentation Skills, Principles of Radio Navigation and Applications, Radio Science.</p>
               </div>
               <div>
                 <h4 className="text-lg font-medium text-slate-200">BSc (Honours) in Physics</h4>

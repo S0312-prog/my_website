@@ -8,10 +8,22 @@ export default function Experience() {
       organization: "Center for Radio Astronomy and Astrophysics Mackenzie (CRAAM)",
       period: "Aug 2025 – Present",
       description: [
-        "Investigating morphology and temporal evolution of solar active regions at 30 THz using AR30T and SP30T data.",
-        "Computing Contribution Functions (CFs) using semi-empirical solar atmospheric models (VAL/FAL) to determine formation heights across instrument bandpasses.",
-        "Applying temporal averaging and cross-correlation to suppress noise and analyze solar oscillations.",
-        "Created a catalogue of AR30T observations in UTC."
+        "Probing sunspot thermal stratification, Wilson depression, and post-flare three-minute umbral wave dynamics by combining AR30T 10 μm (30 THz) observations, ALMA millimeter constraints, and 1D/3D non-LTE radiative transfer modeling.",
+        "Computing Contribution Functions (CFs) using semi-empirical solar atmospheric models to determine formation heights across instrument bandpasses, and applying temporal averaging and cross-correlation to analyze 30 THz solar oscillations.",
+        "Constrained chromospheric evaporation upflow velocities and conductive cooling timescales in an M6.1 flare using POEMAS (45 GHz), RSTN (15 GHz), GOES, and SDO/AIA–HMI observations.",
+        "Conducting SDO/AIA Differential Emission Measure (DEM) inversions and HMI line-of-sight magnetogram analysis for a collaborative flare study on pre-flare heating and flux cancellation along the polarity inversion line.",
+        "Co-authored a multi-instrument flare timing study (ApJ, 2026), deriving coronal loop lengths via de-projected SDO/AIA 1700 Å and HMI footpoints and constraining thermal–nonthermal peak delays using GOES and RHESSI data.",
+        "Created a standardized UTC catalogue for AR30THz observations."
+      ]
+    },
+    {
+      title: "Computational Solar Physics & Statistical Inference",
+      organization: "ButterflAI 2.0: Solar Dynamo Modeling",
+      period: "Oct 2026 – Present",
+      description: [
+        "Formulated a 2D non-homogeneous Poisson point process model in PyTorch to quantify active region emergence rates across 12 solar cycles (1874–present) and infer latent subsurface toroidal magnetic field dynamics.",
+        "Built a partially pooled hierarchical optimization framework validated with 9-fold leave-one-cycle-out (LOCO) cross-validation and time-rescaling Kolmogorov–Smirnov (KS) tests.",
+        "Generated synthetic butterfly diagrams via 2D thinning algorithms to evaluate empirical drift and latitudinal width scaling across ablation regimes."
       ]
     },
     {

@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Mic, Users, Sparkles } from 'lucide-react';
+import { Mic, Users, Sparkles, ExternalLink } from 'lucide-react';
 
 export default function Activities() {
   const conferences = [
@@ -13,16 +13,21 @@ export default function Activities() {
   ];
 
   const leadership = [
-    { role: "Co-Founder, Solar OpenMonitor", detail: "Open-access, multi-instrument analysis of solar flares on a shared timeline.", period: "Current" },
-    { role: "DKIST Observation Campaign", detail: "Led the coordination between the AR30T and DKIST telescope teams to set the pointing specifications.", period: "Current" },
-    { role: "English Tutor, BridgeLang", detail: "Teaching English at intermediate level.", period: "Current" },
-    { role: "Teaching Intern, SAMBHAJ NGO", detail: "Taught Mathematics, English and Science to K-12 students from underprivileged communities.", period: "Jan 2024 – May 2024" }
+    { role: "Co-Founder, Solar OpenMonitor", detail: "Open-access, multi-instrument analysis of solar flares on a shared timeline.", period: "Present" },
+    { role: "English Tutor, BridgeLang", detail: "English tutor for intermediate level.", period: "Present" },
+    { role: "DKIST Observation Campaign", detail: "Relayed DKIST-team pointing coordinates to the AR30THz team.", period: "Sep 2026 – Oct 2026" },
+    { role: "Teaching Intern, SAMBHAJ NGO", detail: "Instructed K-12 students in Mathematics, English, and Science using interactive and creative pedagogy. Awarded Certificate of Appreciation.", period: "Jan 2024 – May 2024" }
   ];
 
-  const outreach = [
-    "Solar Radio Burst Tracker (current).",
-    "Radio Galaxy Zoo EMU and Eclipsing Binary Patrol (analyzing stellar light curves).",
-    "Vidyut Physics Society: Research and Editorial Board (Miranda House)."
+  const outreach: { text: string; link?: string; linkLabel?: string }[] = [
+    {
+      text: "NASA Space Apps Hackathon – “M.A.P.S.” Mission Design Game (Nov 2026): Co-developed a WebGL/React educational space-mission simulator grounded in NASA (LCROSS, LRO) and ESA (JUICE) architectures, leading the Ganymede campaign and crew radiation shielding modeling during solar storms.",
+      link: "https://playmaps.online/",
+      linkLabel: "Play M.A.P.S."
+    },
+    { text: "Solar Radio Burst Tracker (current)." },
+    { text: "Radio Galaxy Zoo EMU and Eclipsing Binary Patrol (analyzing stellar light curves)." },
+    { text: "Vidyut Physics Society: Research and Editorial Board (Miranda House)." }
   ];
 
   return (
@@ -90,9 +95,22 @@ export default function Activities() {
               </h3>
               <ul className="space-y-3">
                 {outreach.map((item) => (
-                  <li key={item} className="text-sm text-slate-300 flex items-start gap-2">
+                  <li key={item.text} className="text-sm text-slate-300 flex items-start gap-2">
                     <span className="text-amber-500 mt-1">✦</span>
-                    {item}
+                    <div>
+                      <span>{item.text}</span>
+                      {item.link && (
+                        <a
+                          href={item.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 ml-2 text-amber-400 hover:text-amber-300 underline underline-offset-4 font-medium"
+                        >
+                          <span>{item.linkLabel}</span>
+                          <ExternalLink size={12} />
+                        </a>
+                      )}
+                    </div>
                   </li>
                 ))}
               </ul>

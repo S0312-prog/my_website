@@ -50,6 +50,10 @@ export default function Contact() {
               <Github size={24} />
               <span className="font-medium">GitHub</span>
             </a>
+            <a href="https://orcid.org/0009-0008-9486-6417" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-slate-400 hover:text-amber-500 transition-colors">
+              <span className="inline-flex items-center justify-center w-6 h-6 rounded-full border border-current text-[10px] font-bold">iD</span>
+              <span className="font-medium">ORCID</span>
+            </a>
           </div>
         </motion.div>
       </div>

@@ -5,11 +5,11 @@ export default function Publications() {
   const skillGroups = [
     {
       name: "Programming",
-      skills: ["Python (NumPy, SciPy, Matplotlib, SunPy)", "IDL", "Scilab", "LaTeX", "Git/GitHub"]
+      skills: ["Python (NumPy, SciPy, Matplotlib, SunPy, PyTorch)", "IDL", "Scilab", "LaTeX", "Git/GitHub"]
     },
     {
       name: "Specialized Tools",
-      skills: ["PyXspec/XSPEC", "Sherpa", "OSPEX", "HEASoft/FTOOLS", "TOPCAT", "MESA", "PAKAL 3D"]
+      skills: ["PyXspec/XSPEC", "Sherpa", "OSPEX", "HEASoft/FTOOLS", "TOPCAT", "MESA"]
     },
     {
       name: "Methods",
@@ -19,9 +19,11 @@ export default function Publications() {
         "Multi-instrument Data Calibration & Analysis",
         "FITS Handling",
         "MCMC Analysis",
+        "PAKAL 3D Modeling",
         "Wavelet Analysis",
         "Fast Fourier Transform",
-        "1D Solar Atmospheric Modeling"
+        "1D Solar Atmospheric Modeling",
+        "Radiative Transfer"
       ]
     }
   ];
@@ -43,13 +45,23 @@ export default function Publications() {
 
             <div className="space-y-6">
               <div className="block bg-slate-950/80 p-6 rounded-xl border border-slate-800 relative overflow-hidden">
-                <div className="absolute top-0 right-0 bg-slate-700 text-slate-100 text-[10px] font-bold px-3 py-1 rounded-bl-lg uppercase tracking-wider z-10">
-                  In Preparation
+                <div className="absolute top-0 right-0 bg-amber-500/20 border-l border-b border-amber-500/30 text-amber-400 text-[10px] font-bold px-3 py-1 rounded-bl-lg uppercase tracking-wider z-10">
+                  Submitted
                 </div>
                 <p className="text-slate-300 text-sm leading-relaxed mb-3 mt-2">
                   <span className="font-semibold text-slate-100">Sadangaya, S. S., Giménez de Castro, C. G., Perriyil, S. M., Simões, P. J. A., & Cauzzi, G.</span> "Delayed Amplification of Sub-cutoff Evanescent Oscillations in the Squeezed Umbral Column at 30 THz Following an X-Class Flare."
                 </p>
-                <p className="text-amber-500 text-sm font-medium mt-4">To be submitted to The Astrophysical Journal</p>
+                <p className="text-amber-500 text-sm font-medium mt-4">Submitted to The Astrophysical Journal (ApJ)</p>
+              </div>
+
+              <div className="block bg-slate-950/80 p-6 rounded-xl border border-slate-800 relative overflow-hidden">
+                <div className="absolute top-0 right-0 bg-slate-700 text-slate-100 text-[10px] font-bold px-3 py-1 rounded-bl-lg uppercase tracking-wider z-10">
+                  In Preparation
+                </div>
+                <p className="text-slate-300 text-sm leading-relaxed mb-3 mt-2">
+                  <span className="font-semibold text-slate-100">Romero, R. M., Perriyil, S. M., Sadangaya, S. S., Simões, P. J. A., Valio, A., Giménez de Castro, C. G., Raulin, J.-P., & Szpigel, S.</span> "Solar OpenMonitor: A Browser-Native Platform for Multi-Instrument Solar Flare Quick-Look Analysis."
+                </p>
+                <p className="text-amber-500 text-sm font-medium mt-4">In preparation</p>
               </div>
 
               <a href="https://iopscience.iop.org/article/10.3847/1538-4357/ae3061" target="_blank" rel="noopener noreferrer" className="block bg-slate-950/80 p-6 rounded-xl border border-slate-800 hover:border-amber-500/50 hover:bg-slate-900 transition-all group">
